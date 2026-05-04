@@ -1,0 +1,27 @@
+# Залежності (найважливіше!)
+node_modules/
+jspm_packages/
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Результати тестів (якщо Puppeteer робить скріншоти)
+screenshots/
+travis_debug/
+
+# Системні файли
+.DS_Store
+Thumbs.db
+
+# Налаштування редакторів
+.vscode/
+.idea/
+*.swp
+*.sublime-project
+*.sublime-workspace
+
+# Результати збірки (якщо будеш білдити проєкт)
+dist/
+build/
